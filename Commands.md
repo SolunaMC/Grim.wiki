@@ -8,6 +8,8 @@
 | --------------------------| ------------- | ---------------------------------------------                             |
 | /grim help                | grim.help     | Shows a list of commands and descriptions
 | /grim alerts              | grim.alerts   | Toggles receiving alert violations
+| /grim brands              | grim.brand    | Toggles receiving client brand notifications
+| /grim brands stats        | grim.brand.stats | Shows brands, detected mods and client versions of online players, see [Client detection](https://github.com/SolunaMC/Grim/wiki/Client-detection)
 | /grim profile <player>    | grim.profile  | Shows information about a player, such as client version and sensitivity
 | /grim reload              | grim.reload   | Reloads all config files, this also resets all online violations
 | /grim spectate <player>   | grim.spectate | Go into spectator and teleport to the player

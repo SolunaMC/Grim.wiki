@@ -7,6 +7,8 @@
 * ### [Database](https://github.com/SolunaMC/Grim/wiki/Database)
   * [History](https://github.com/SolunaMC/Grim/wiki/Database-History)
   * [Settings](https://github.com/SolunaMC/Grim/wiki/Database-Settings)
+* ### [Client detection](https://github.com/SolunaMC/Grim/wiki/Client-detection)
+* ### [Bedrock support (experimental)](https://github.com/SolunaMC/Grim/wiki/Bedrock-support)
 * ### [Discord webhooks](https://github.com/SolunaMC/Grim/wiki/Discord-webhooks)
 * ### [Design philosophy](https://github.com/SolunaMC/Grim/wiki/Design-Philosophy)
 * ### [Supported platforms](https://github.com/SolunaMC/Grim/wiki/Supported-platforms)

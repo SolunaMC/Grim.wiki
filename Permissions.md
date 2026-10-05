@@ -41,6 +41,10 @@ List of permissions Grim uses.
 ## Command permissions
 Command permissions can be found on the [command wiki page](https://github.com/SolunaMC/Grim/wiki/Commands)
 
+Client detection permissions:
+
+* `grim.brand.stats` - Use `/grim brands stats`.
+
 History permissions:
 
 * `grim.history` - Use `/grim history` read commands.
