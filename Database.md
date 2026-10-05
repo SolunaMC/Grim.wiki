@@ -464,4 +464,4 @@ Different parts of Grim use the database differently. See the dedicated pages:
 - [History](Database-History) - `/grim history`, violation records, sessions
 - [Settings](Database-Settings) - persisted player toggles and internal key/value settings
 
-More information in the [readme](https://github.com/GrimAnticheat/Grim).
+More information in the [readme](https://github.com/SolunaMC/Grim).

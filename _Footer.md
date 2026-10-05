@@ -1,1 +1,1 @@
-More information in the [readme](https://github.com/GrimAnticheat/Grim).
+More information in the [readme](https://github.com/SolunaMC/Grim).

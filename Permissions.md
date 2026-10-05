@@ -39,7 +39,7 @@ List of permissions Grim uses.
 
 
 ## Command permissions
-Command permissions can be found on the [command wiki page](https://github.com/GrimAnticheat/Grim/wiki/Commands)
+Command permissions can be found on the [command wiki page](https://github.com/SolunaMC/Grim/wiki/Commands)
 
 History permissions:
 
